@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Module-Build-0.4234.tar.gz",
+      "gost12": "8211da42be6c51ee09efd021bddb26682d16855c0e5a738e129c69f89ab230d7",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Module-Build-0.4234.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/L/LE/LEONT/Module-Build-0.4234.tar.gz",
+      "sha256": "66aeac6127418be5e471ead3744648c766bd01482825c5b66652675f2bc86a8f",
+      "size": 311666,
+      "token": "https://cpan.metacpan.org/authors/id/L/LE/LEONT/Module-Build-0.4234.tar.gz",
+      "wanted": "Module-Build-0.4234.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Module-Build",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.4234-1",
+    "name": "perl-Module-Build",
+    "release": "1",
+    "version": "0.4234"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Module-Build.spec",
+    "gost12": "f8fd90f7895fb7080c7ac35b3815f780fbdaa122801aff825ddd5134dc12a352",
+    "preprocessed_sha256": "2b26fdf9f3a4ddd4dae643dc9a42d9f443e134dc9b277b57d999f5f957312c0c",
+    "sha256": "94a165eae268009c0ba7d0af4e3dec6db280ad56f04e4ab7b7da0c9d0004e04b"
+  }
+}

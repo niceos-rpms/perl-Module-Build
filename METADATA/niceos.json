@@ -1,0 +1,100 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-module-build:perl-module-build:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "perl",
+      "perl(ExtUtils::MakeMaker)"
+    ],
+    "Requires": [
+      "perl",
+      "perl(:MODULE_COMPAT_5.38.2)"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Module-Build@0.4234-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "fed40bd586f3228327dd9e0648fc12819648cbe5e02d85fb951f52b4594a547c",
+  "metadata_format": 2,
+  "package_dir": "perl-Module-Build",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Module-Build.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Module-Build-0.4234.tar.gz",
+        "gost12": "8211da42be6c51ee09efd021bddb26682d16855c0e5a738e129c69f89ab230d7",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Module-Build-0.4234.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/L/LE/LEONT/Module-Build-0.4234.tar.gz",
+        "sha256": "66aeac6127418be5e471ead3744648c766bd01482825c5b66652675f2bc86a8f",
+        "size": 311666,
+        "token": "https://cpan.metacpan.org/authors/id/L/LE/LEONT/Module-Build-0.4234.tar.gz",
+        "wanted": "Module-Build-0.4234.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.4234-1",
+    "gost12": "f8fd90f7895fb7080c7ac35b3815f780fbdaa122801aff825ddd5134dc12a352",
+    "license": "Artistic-1.0-Perl",
+    "name_tag": "perl-Module-Build",
+    "preprocessed_sha256": "2b26fdf9f3a4ddd4dae643dc9a42d9f443e134dc9b277b57d999f5f957312c0c",
+    "release": "1",
+    "sha256": "94a165eae268009c0ba7d0af4e3dec6db280ad56f04e4ab7b7da0c9d0004e04b",
+    "summary": "Tools for building and installing Perl modules",
+    "url": "https://metacpan.org/pod/Module::Build",
+    "version": "0.4234"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

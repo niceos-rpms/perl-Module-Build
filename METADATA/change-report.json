@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "perl-Module-Build",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "0.4234-1",
+        "old": "0.4234-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "perl-Module-Build",
+        "old": "perl-Module-Build"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "0.4234",
+        "old": "0.4234"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "Module-Build-0.4234.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "94a165eae268009c0ba7d0af4e3dec6db280ad56f04e4ab7b7da0c9d0004e04b",
+      "exists_in_core": true,
+      "new_sha256": "94a165eae268009c0ba7d0af4e3dec6db280ad56f04e4ab7b7da0c9d0004e04b",
+      "old_lock_sha256": "94a165eae268009c0ba7d0af4e3dec6db280ad56f04e4ab7b7da0c9d0004e04b"
+    },
+    "spec_file": "perl-Module-Build.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "perl-Module-Build",
+  "run_id": "20260427T175349Z"
+}

@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/pod/Module::Build"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Module-Build",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Module-Build"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.4234-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "94a165eae268009c0ba7d0af4e3dec6db280ad56f04e4ab7b7da0c9d0004e04b"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "fed40bd586f3228327dd9e0648fc12819648cbe5e02d85fb951f52b4594a547c"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Module-Build@0.4234-1",
+      "type": "library",
+      "version": "0.4234-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "66aeac6127418be5e471ead3744648c766bd01482825c5b66652675f2bc86a8f"
+        }
+      ],
+      "name": "Module-Build-0.4234.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/L/LE/LEONT/Module-Build-0.4234.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Module-Build-0.4234.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/pod/Module::Build"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Module-Build",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Module-Build"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.4234-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "94a165eae268009c0ba7d0af4e3dec6db280ad56f04e4ab7b7da0c9d0004e04b"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "fed40bd586f3228327dd9e0648fc12819648cbe5e02d85fb951f52b4594a547c"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Module-Build@0.4234-1",
+      "type": "library",
+      "version": "0.4234-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
